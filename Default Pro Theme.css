@@ -1,5 +1,5 @@
 /* ===================================================================== */
-/* ☀️ 1. Light Theme Base & Text Formatting                              */
+/* 1. Light Theme Base & Text Formatting                              */
 /* ===================================================================== */
 
 body.theme-light {
@@ -22,7 +22,7 @@ body.theme-light .markdown-rendered h1, body.theme-light .cm-s-obsidian .HyperMD
 
 
 /* ===================================================================== */
-/* 🌙 2. Dark Theme Base & Headings                                      */
+/* 2. Dark Theme Base & Headings                                      */
 /* ===================================================================== */
 
 body.theme-dark {
@@ -45,7 +45,7 @@ body.theme-dark .markdown-rendered h1, body.theme-dark .cm-s-obsidian .HyperMD-h
 
 
 /* ===================================================================== */
-/* 💬 3. Blockquotes (Transparent)                                       */
+/* 3. Blockquotes (Transparent)                                       */
 /* ===================================================================== */
 
 body.theme-light .markdown-rendered blockquote, 
@@ -62,7 +62,7 @@ body.theme-dark .cm-s-obsidian .HyperMD-quote {
 
 
 /* ===================================================================== */
-/* 🖍️ 4. Text Highlights                                                 */
+/* 4. Text Highlights                                                 */
 /* ===================================================================== */
 
 body .cm-s-obsidian span.cm-highlight, body .cm-s-obsidian .cm-highlight, body .markdown-rendered mark {
@@ -78,7 +78,7 @@ html body.is-mobile .cm-s-obsidian span.cm-highlight, html body.is-mobile .cm-s-
 
 
 /* ===================================================================== */
-/* 🔢 5. Numbered Lists & Sub-lists Colors (1, 2, 3...)                  */
+/* 5. Numbered Lists & Sub-lists Colors (1, 2, 3...)                  */
 /* ===================================================================== */
 
 /* Light Mode Ordered Lists */
@@ -95,7 +95,7 @@ body.theme-dark .cm-s-obsidian .cm-formatting-list-ol {
 
 
 /* ===================================================================== */
-/* 📁 6. File Explorer Tree Sidebar Side Border (Color & Style)          */
+/* 6. File Explorer Tree Sidebar Side Border (Color & Style)          */
 /* ===================================================================== */
 
 /* Light Mode Tree Border */
@@ -112,7 +112,7 @@ body.theme-dark .workspace .tree-item-children {
 
 
 /* ===================================================================== */
-/* 🔵 7. Unordered Lists (Bullets & Sub-bullets) Coloring                */
+/* 7. Unordered Lists (Bullets & Sub-bullets) Coloring                */
 /* ===================================================================== */
 
 /* Light Mode Bullets */
@@ -129,7 +129,7 @@ body.theme-dark .cm-s-obsidian .cm-formatting-list-ul {
 
 
 /* ===================================================================== */
-/* 🔗 8. Links Coloring (Internal & External)                            */
+/* 8. Links Coloring (Internal & External)                            */
 /* ===================================================================== */
 
 body.theme-light {
@@ -158,7 +158,7 @@ body.theme-dark .cm-s-obsidian span.cm-link {
 
 
 /* ===================================================================== */
-/* 🗺️ 9. Mind Maps (Canvas & Mermaid) Coloring                           */
+/* 9. Mind Maps (Canvas & Mermaid) Coloring                           */
 /* ===================================================================== */
 
 body.theme-light .mermaid rect, body.theme-light .mermaid circle, body.theme-light .mermaid polygon, body.theme-light .mermaid path, body.theme-light .mermaid .edgePath .path { 
@@ -183,7 +183,7 @@ body.theme-dark .canvas-edges path.canvas-path { stroke: #3e9be7 !important; }
 
 
 /* ===================================================================== */
-/* 💻 10. Syntax Highlighting Colors Inside Code Blocks Only             */
+/* 10. Syntax Highlighting Colors Inside Code Blocks Only             */
 /* ===================================================================== */
 
 /* Dark mode syntax colors */
@@ -228,7 +228,7 @@ html body.theme-light .cm-s-obsidian span.cm-comment { color: var(--code-comment
 
 
 /* ===================================================================== */
-/* 📁 11. Sidebar Tree Lines - Smart Coloring for Active Files Only      */
+/* 11. Sidebar Tree Lines - Smart Coloring for Active Files Only      */
 /* ===================================================================== */
 
 /* Default faded line (slightly transparent) */
@@ -260,7 +260,7 @@ body.theme-light .workspace .tree-item-self.is-active + .tree-item-children {
 
 
 /* ===================================================================== */
-/* 📢 12. Callouts - Dashed Line Under Title and Outer Border            */
+/* 12. Callouts - Dashed Line Under Title and Outer Border            */
 /* ===================================================================== */
 
 /* Calling the original callout colors */
@@ -291,7 +291,7 @@ body .callout-title {
 
 
 /* ===================================================================== */
-/* 🔢 13. Numbered Lists (1, 2, 3) - Root Fix for Coloring               */
+/* 13. Numbered Lists (1, 2, 3) - Root Fix for Coloring               */
 /* ===================================================================== */
 
 body.theme-light { --list-marker-color: #15538C !important; }
@@ -312,7 +312,7 @@ body.theme-dark .cm-s-obsidian .cm-list-n {
 
 
 /* ===================================================================== */
-/* 💻 14. Inline Code - Text Coloring in Red                             */
+/* 14. Inline Code - Text Coloring in Red                             */
 /* ===================================================================== */
 
 /* Dark mode - Light red */
@@ -329,7 +329,7 @@ html body.theme-light .markdown-rendered :not(pre) > code {
 
 
 /* ===================================================================== */
-/* ✅ 15. Tasks (Checkboxes) - Green Background and White Checkmark      */
+/* 15. Tasks (Checkboxes) - Green Background and White Checkmark      */
 /* ===================================================================== */
 
 /* Using core Obsidian variables to change the box and checkmark color */
@@ -339,10 +339,10 @@ body {
 
 
 /* ===================================================================== */
-/* 💻📱 16. Code Syntax Highlighting (Laptop & Mobile - Max Priority)    */
+/* 16. Code Syntax Highlighting (Laptop & Mobile - Max Priority)    */
 /* ===================================================================== */
 
-/* 🌞 Light Mode */
+/* Light Mode */
 html body.theme-light .markdown-rendered pre[class*="language-"] code,
 html body.theme-light .markdown-rendered pre[class*="language-"] code *,
 html body.theme-light .cm-line.HyperMD-codeblock,
