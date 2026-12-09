@@ -70,6 +70,8 @@ Unlike the other files that are strictly tied to the AnuPpuccin theme's layout a
 
 See how this transforms your workspace (Note: These showcase the AnuPpuccin Mod, not the Default Pro Theme):
 
+### Note There may be changes in colors in the future or some errors may be corrected, but the general appearance, logo and identity remain the same. These are the pictures of the first release: Jul 22, 2026
+
 <div align="center">
   <img src="Screen/D3.png" width="49%">
   <img src="Screen/D4.png" width="49%">
